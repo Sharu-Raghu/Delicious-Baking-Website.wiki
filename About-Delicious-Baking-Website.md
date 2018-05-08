@@ -23,10 +23,10 @@ We are also currently working on recipes for Dairy-free, pastires in our Feature
 
 ## Web Technologies:
 
-   *  Bootstrap 4
-   *     HTML5
-   *     CSS3
-   *     Photoshop
+* Bootstrap4
+* HTML5
+* CSS3
+* Adobe Photoshop
 
 ## NOTE:
 
